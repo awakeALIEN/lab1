@@ -1,0 +1,1 @@
+/usr/bin/clang++  -O0 -Wall -g2 -ggdb CMakeFiles/cminusfc.dir/main.cpp.o CMakeFiles/cminusfc.dir/cminusf_builder.cpp.o -o ../../cminusfc  ../../libIR_lib.a ../../libcommon.a ../../libsyntax.a -lstdc++fs /usr/lib/llvm-10/lib/libLLVMSupport.a -lz -lrt -ldl -ltinfo -lpthread -lm /usr/lib/llvm-10/lib/libLLVMDemangle.a 

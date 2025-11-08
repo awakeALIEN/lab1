@@ -1,0 +1,5 @@
+# Hashes of file build rules.
+99c0ad8192b42ec9d7d45cddee57d363 src/parser/lexical_analyzer.c
+455c6943453af756d3128d84211c05b5 src/parser/syntax_analyzer.c
+f83451c0678a84dfe501151109757c37 tests/2-ir-gen/warmup/calculator/calc_lex.c
+556dcf49591477a287a36e45f4b7a922 tests/2-ir-gen/warmup/calculator/calc_syntax.c

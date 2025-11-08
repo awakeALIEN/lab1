@@ -1,0 +1,379 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						8
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						7
+					]
+				},
+				{
+					"build" : "src",
+					"childIndexes" : 
+					[
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src-Debug-b6cf2213fc5053b67c22.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "src"
+				},
+				{
+					"build" : "src/parser",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src.parser-Debug-9951acde391748876ff4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "src/parser",
+					"targetIndexes" : 
+					[
+						8,
+						9,
+						14
+					]
+				},
+				{
+					"build" : "src/common",
+					"jsonFile" : "directory-src.common-Debug-26ca1aee19599f655637.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "src/common",
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"build" : "src/logging",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src.logging-Debug-ef4f5ce63c73a6158203.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "src/logging",
+					"targetIndexes" : 
+					[
+						15,
+						16
+					]
+				},
+				{
+					"build" : "src/cminusfc",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src.cminusfc-Debug-532adeb338daffcae36e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "src/cminusfc",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "src/lightir",
+					"jsonFile" : "directory-src.lightir-Debug-da4fad8b85d82b4244f3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "src/lightir",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "src/io",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src.io-Debug-6ff8f7780d0e24674936.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "src/io",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "tests",
+					"childIndexes" : 
+					[
+						9
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-tests-Debug-b01f6abb0ab61427ef3b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tests"
+				},
+				{
+					"build" : "tests/2-ir-gen/warmup",
+					"childIndexes" : 
+					[
+						10
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-tests.2-ir-gen.warmup-Debug-e55675e033250f6bbc64.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 8,
+					"projectIndex" : 0,
+					"source" : "tests/2-ir-gen/warmup",
+					"targetIndexes" : 
+					[
+						6,
+						10,
+						11,
+						12,
+						13
+					]
+				},
+				{
+					"build" : "tests/2-ir-gen/warmup/calculator",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-tests.2-ir-gen.warmup.calculator-Debug-973f7d5d2a9782271cb5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 9,
+					"projectIndex" : 0,
+					"source" : "tests/2-ir-gen/warmup/calculator",
+					"targetIndexes" : 
+					[
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10
+					],
+					"name" : "CMINUSF",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 6,
+					"id" : "IR_lib::@c9561dcc09e3e736d762",
+					"jsonFile" : "target-IR_lib-Debug-c7304d0ab063a1db20c6.json",
+					"name" : "IR_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 10,
+					"id" : "calc::@dcfe9f135c151a2906cc",
+					"jsonFile" : "target-calc-Debug-b50b8908411a7f46507b.json",
+					"name" : "calc",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 10,
+					"id" : "calc_syntax::@dcfe9f135c151a2906cc",
+					"jsonFile" : "target-calc_syntax-Debug-12d880488c7dfbc94111.json",
+					"name" : "calc_syntax",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "cminus_io::@8c9074cf2e563e673ee9",
+					"jsonFile" : "target-cminus_io-Debug-d0f6bbaddac8b15a5bc9.json",
+					"name" : "cminus_io",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "cminusfc::@ec2797c3c79ab9a094e3",
+					"jsonFile" : "target-cminusfc-Debug-3ce717a34f05b50a6bbe.json",
+					"name" : "cminusfc",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "common::@af79f3804eddddbfa7f1",
+					"jsonFile" : "target-common-Debug-645f46f489ad29b5bc9e.json",
+					"name" : "common",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "gcd_array_generator::@4e8f474054476efecc05",
+					"jsonFile" : "target-gcd_array_generator-Debug-fbf056384adc3fbacf6a.json",
+					"name" : "gcd_array_generator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "intrinsics_gen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-intrinsics_gen-Debug-da5fcf2324630ddeba8c.json",
+					"name" : "intrinsics_gen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "lexer::@980325688ee7b2ed96bc",
+					"jsonFile" : "target-lexer-Debug-57a7fb20f389dfc40a8f.json",
+					"name" : "lexer",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "parser::@980325688ee7b2ed96bc",
+					"jsonFile" : "target-parser-Debug-73765df5c79265931523.json",
+					"name" : "parser",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "stu_assign_generator::@4e8f474054476efecc05",
+					"jsonFile" : "target-stu_assign_generator-Debug-f2ca37b9a0a1eabd68e1.json",
+					"name" : "stu_assign_generator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "stu_fun_generator::@4e8f474054476efecc05",
+					"jsonFile" : "target-stu_fun_generator-Debug-351385fad381c0cbc57a.json",
+					"name" : "stu_fun_generator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "stu_if_generator::@4e8f474054476efecc05",
+					"jsonFile" : "target-stu_if_generator-Debug-b991d62053782a14cdbc.json",
+					"name" : "stu_if_generator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "stu_while_generator::@4e8f474054476efecc05",
+					"jsonFile" : "target-stu_while_generator-Debug-31555dab4dc94247ea5b.json",
+					"name" : "stu_while_generator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "syntax::@980325688ee7b2ed96bc",
+					"jsonFile" : "target-syntax-Debug-5902fad9aa6dd055cf94.json",
+					"name" : "syntax",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "test_ast::@48bfaf6ebac2073e8858",
+					"jsonFile" : "target-test_ast-Debug-c9d8e5b9957180a6beed.json",
+					"name" : "test_ast",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "test_logging::@48bfaf6ebac2073e8858",
+					"jsonFile" : "target-test_logging-Debug-0b21eba1c4c28924fc47.json",
+					"name" : "test_logging",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/xxy/Desktop/USTC-Compiler-Engineering-2025-main/build",
+		"source" : "/home/xxy/Desktop/USTC-Compiler-Engineering-2025-main"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

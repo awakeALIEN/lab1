@@ -1,0 +1,1 @@
+/usr/bin/clang++  -O0 -Wall -g2 -ggdb CMakeFiles/gcd_array_generator.dir/ta_gcd/gcd_array_generator.cpp.o -o ../../../gcd_array_generator  ../../../libIR_lib.a /usr/lib/llvm-10/lib/libLLVMSupport.a -lz -lrt -ldl -ltinfo -lpthread -lm /usr/lib/llvm-10/lib/libLLVMDemangle.a 

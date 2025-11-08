@@ -1,0 +1,1 @@
+/usr/bin/clang++  -O0 -Wall -g2 -ggdb CMakeFiles/calc.dir/calc.cpp.o CMakeFiles/calc.dir/calc_ast.cpp.o CMakeFiles/calc.dir/calc_builder.cpp.o -o ../../../../calc  ../../../../libIR_lib.a ../../../../libcalc_syntax.a ../../../../libcommon.a /usr/lib/llvm-10/lib/libLLVMSupport.a -lz -lrt -ldl -ltinfo -lpthread -lm /usr/lib/llvm-10/lib/libLLVMDemangle.a 
